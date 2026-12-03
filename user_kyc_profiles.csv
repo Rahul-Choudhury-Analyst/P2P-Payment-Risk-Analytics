@@ -1,0 +1,201 @@
+user_id,account_age_days,kyc_tier,city,risk_score
+USR001,659,Tier 1,Mumbai,32
+USR002,109,EDD,Delhi,44
+USR003,228,Tier 2,Jaipur,24
+USR004,464,Tier 2,Mumbai,27
+USR005,225,Tier 1,Delhi,46
+USR006,357,Tier 1,Kolkata,63
+USR007,570,Tier 1,Surat,43
+USR008,682,EDD,Kolkata,24
+USR009,469,Tier 2,Bengaluru,33
+USR010,704,Tier 2,Surat,14
+USR011,393,Tier 1,Jaipur,42
+USR012,37,EDD,Chennai,30
+USR013,676,Tier 2,Chennai,41
+USR014,257,Tier 1,Jaipur,60
+USR015,229,Tier 1,Jaipur,33
+USR016,647,Tier 1,Chennai,35
+USR017,484,Tier 1,Kolkata,58
+USR018,661,Tier 2,Delhi,31
+USR019,274,Tier 1,Bengaluru,57
+USR020,387,Tier 1,Jaipur,35
+USR021,119,Tier 2,Kolkata,33
+USR022,502,Tier 1,Jaipur,29
+USR023,545,Tier 1,Chennai,63
+USR024,692,Tier 1,Ahmedabad,48
+USR025,70,Tier 1,Mumbai,46
+USR026,77,Tier 2,Hyderabad,13
+USR027,248,Tier 1,Ahmedabad,42
+USR028,489,Tier 2,Hyderabad,36
+USR029,425,Tier 2,Mumbai,39
+USR030,352,Tier 1,Hyderabad,31
+USR031,192,Tier 2,Ahmedabad,27
+USR032,672,Tier 1,Mumbai,59
+USR033,497,Tier 1,Chennai,38
+USR034,404,EDD,Ahmedabad,26
+USR035,308,EDD,Mumbai,23
+USR036,56,Tier 2,Jaipur,40
+USR037,195,Tier 1,Surat,29
+USR038,588,Tier 1,Surat,40
+USR039,602,Tier 2,Pune,43
+USR040,410,Tier 1,Kolkata,33
+USR041,641,Tier 1,Delhi,61
+USR042,362,Tier 1,Hyderabad,29
+USR043,561,Tier 1,Surat,44
+USR044,684,EDD,Bengaluru,16
+USR045,293,Tier 1,Hyderabad,63
+USR046,57,Tier 2,Chennai,15
+USR047,138,Tier 1,Kolkata,65
+USR048,82,Tier 2,Jaipur,19
+USR049,47,Tier 2,Pune,29
+USR050,110,Tier 1,Jaipur,47
+USR051,171,EDD,Chennai,21
+USR052,690,Tier 2,Kolkata,25
+USR053,486,EDD,Hyderabad,24
+USR054,29,EDD,Chennai,22
+USR055,661,Tier 2,Chennai,42
+USR056,272,EDD,Surat,21
+USR057,326,Tier 1,Surat,52
+USR058,50,Tier 1,Mumbai,52
+USR059,76,Tier 1,Surat,46
+USR060,321,Tier 1,Pune,51
+USR061,685,Tier 1,Bengaluru,49
+USR062,5,Tier 1,Kolkata,44
+USR063,457,Tier 2,Jaipur,23
+USR064,684,Tier 1,Surat,65
+USR065,208,Tier 1,Mumbai,34
+USR066,429,Tier 2,Chennai,22
+USR067,709,Tier 1,Delhi,25
+USR068,575,Tier 2,Delhi,25
+USR069,458,Tier 1,Jaipur,64
+USR070,491,EDD,Kolkata,38
+USR071,249,Tier 2,Ahmedabad,27
+USR072,332,Tier 1,Delhi,59
+USR073,161,Tier 1,Delhi,38
+USR074,68,Tier 2,Chennai,23
+USR075,11,Tier 2,Kolkata,32
+USR076,284,Tier 2,Ahmedabad,37
+USR077,174,Tier 2,Bengaluru,39
+USR078,582,Tier 1,Delhi,26
+USR079,56,Tier 1,Chennai,41
+USR080,393,Tier 1,Chennai,42
+USR081,557,EDD,Pune,13
+USR082,36,Tier 2,Hyderabad,25
+USR083,489,Tier 1,Surat,32
+USR084,625,Tier 1,Delhi,63
+USR085,324,Tier 1,Chennai,61
+USR086,718,Tier 1,Surat,44
+USR087,443,Tier 2,Delhi,33
+USR088,435,Tier 2,Delhi,41
+USR089,185,EDD,Kolkata,43
+USR090,611,Tier 1,Pune,42
+USR091,480,Tier 1,Surat,61
+USR092,337,Tier 2,Ahmedabad,21
+USR093,615,Tier 2,Jaipur,27
+USR094,421,Tier 2,Jaipur,41
+USR095,22,Tier 2,Kolkata,15
+USR096,600,Tier 1,Ahmedabad,48
+USR097,568,Tier 2,Pune,31
+USR098,128,Tier 1,Pune,37
+USR099,500,Tier 1,Surat,42
+USR100,203,Tier 1,Hyderabad,43
+USR101,551,Tier 1,Kolkata,33
+USR102,507,Tier 2,Mumbai,16
+USR103,353,Tier 1,Mumbai,36
+USR104,508,Tier 2,Surat,14
+USR105,581,EDD,Delhi,29
+USR106,540,Tier 1,Ahmedabad,49
+USR107,640,Tier 1,Surat,28
+USR108,88,Tier 2,Hyderabad,20
+USR109,423,Tier 1,Surat,53
+USR110,294,Tier 1,Delhi,54
+USR111,562,Tier 1,Bengaluru,39
+USR112,319,Tier 1,Surat,63
+USR113,316,EDD,Kolkata,35
+USR114,617,Tier 2,Chennai,12
+USR115,239,Tier 2,Kolkata,11
+USR116,672,EDD,Kolkata,38
+USR117,98,Tier 2,Pune,40
+USR118,169,Tier 1,Chennai,46
+USR119,95,EDD,Kolkata,30
+USR120,560,Tier 2,Chennai,39
+USR121,457,Tier 2,Hyderabad,13
+USR122,720,EDD,Delhi,41
+USR123,569,Tier 1,Jaipur,25
+USR124,125,Tier 1,Ahmedabad,34
+USR125,499,Tier 1,Hyderabad,55
+USR126,618,Tier 1,Bengaluru,57
+USR127,524,Tier 2,Mumbai,27
+USR128,556,EDD,Pune,40
+USR129,334,Tier 1,Hyderabad,37
+USR130,330,Tier 2,Chennai,40
+USR131,42,Tier 1,Jaipur,33
+USR132,543,Tier 1,Mumbai,54
+USR133,276,Tier 1,Surat,46
+USR134,695,Tier 1,Chennai,59
+USR135,75,EDD,Kolkata,25
+USR136,653,Tier 1,Ahmedabad,31
+USR137,62,Tier 2,Pune,28
+USR138,426,Tier 2,Bengaluru,21
+USR139,602,Tier 1,Hyderabad,34
+USR140,687,EDD,Ahmedabad,10
+USR141,358,EDD,Chennai,29
+USR142,499,Tier 1,Hyderabad,31
+USR143,307,Tier 1,Chennai,26
+USR144,298,Tier 1,Surat,39
+USR145,680,Tier 1,Delhi,33
+USR146,456,Tier 1,Surat,27
+USR147,430,Tier 2,Hyderabad,21
+USR148,173,Tier 2,Ahmedabad,26
+USR149,82,Tier 1,Hyderabad,34
+USR150,409,Tier 1,Kolkata,25
+USR151,693,EDD,Surat,26
+USR152,244,Tier 1,Mumbai,55
+USR153,69,Tier 1,Ahmedabad,65
+USR154,51,Tier 1,Kolkata,27
+USR155,555,EDD,Chennai,18
+USR156,429,Tier 1,Ahmedabad,31
+USR157,384,Tier 2,Ahmedabad,23
+USR158,707,Tier 2,Jaipur,33
+USR159,199,Tier 1,Ahmedabad,32
+USR160,346,Tier 2,Bengaluru,25
+USR161,226,Tier 1,Pune,39
+USR162,153,Tier 2,Jaipur,18
+USR163,20,Tier 2,Hyderabad,32
+USR164,58,Tier 2,Chennai,18
+USR165,375,Tier 1,Surat,57
+USR166,679,Tier 2,Kolkata,43
+USR167,416,Tier 1,Delhi,52
+USR168,627,Tier 1,Delhi,34
+USR169,548,Tier 1,Ahmedabad,43
+USR170,122,Tier 2,Hyderabad,45
+USR171,469,Tier 2,Chennai,35
+USR172,266,Tier 1,Bengaluru,48
+USR173,447,Tier 2,Pune,16
+USR174,130,Tier 1,Pune,51
+USR175,324,Tier 2,Delhi,32
+USR176,498,Tier 1,Delhi,39
+USR177,290,Tier 2,Chennai,24
+USR178,189,Tier 1,Kolkata,42
+USR179,151,EDD,Delhi,35
+USR180,548,Tier 1,Chennai,38
+USR181,324,Tier 1,Surat,97
+USR182,637,Tier 1,Delhi,80
+USR183,457,EDD,Kolkata,97
+USR184,118,EDD,Surat,90
+USR185,409,Tier 1,Mumbai,88
+USR186,145,Tier 2,Kolkata,77
+USR187,445,Tier 2,Bengaluru,89
+USR188,411,Tier 2,Chennai,77
+USR189,444,Tier 2,Chennai,97
+USR190,337,Tier 1,Surat,76
+USR191,113,Tier 1,Chennai,75
+USR192,322,EDD,Hyderabad,83
+USR193,527,EDD,Pune,83
+USR194,154,Tier 2,Hyderabad,97
+USR195,648,Tier 1,Ahmedabad,81
+USR196,647,Tier 1,Bengaluru,77
+USR197,315,Tier 2,Surat,92
+USR198,467,EDD,Mumbai,85
+USR199,613,EDD,Chennai,81
+USR200,590,Tier 2,Pune,83
